@@ -1,0 +1,338 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Feature_Manager</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net48</TargetFramework>
+    <GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <Page Remove="Feature_Manager\Fan.xaml" />
+    <Page Remove="Feature_Manager\FnKeyWin.xaml" />
+    <Page Remove="Feature_Manager\GPU_Swtich_Window.xaml" />
+    <Page Remove="Feature_Manager\MainWindow.xaml" />
+    <Page Remove="language\resource_de.xaml" />
+    <Page Remove="language\resource_en-us.xaml" />
+    <Page Remove="language\resource_es.xaml" />
+    <Page Remove="language\resource_fr.xaml" />
+    <Page Remove="language\resource_it.xaml" />
+    <Page Remove="language\resource_ja.xaml" />
+    <Page Remove="language\resource_ko.xaml" />
+    <Page Remove="language\resource_nl.xaml" />
+    <Page Remove="language\resource_pl.xaml" />
+    <Page Remove="language\resource_pt.xaml" />
+    <Page Remove="language\resource_ru.xaml" />
+    <Page Remove="language\resource_tr.xaml" />
+    <Page Remove="language\resource_zh-cn.xaml" />
+    <Page Remove="language\resource_zh-tw.xaml" />
+    <Page Include="Feature_Manager\Fan.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="fan.xaml" />
+    <Page Include="Feature_Manager\FnKeyWin.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="fnkeywin.xaml" />
+    <Page Include="Feature_Manager\GPU_Swtich_Window.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="gpu swtich window.xaml" />
+    <Page Include="Feature_Manager\MainWindow.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="mainwindow.xaml" />
+    <Page Include="language\resource_de.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_de.xaml" />
+    <Page Include="language\resource_en-us.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_en-us.xaml" />
+    <Page Include="language\resource_es.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_es.xaml" />
+    <Page Include="language\resource_fr.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_fr.xaml" />
+    <Page Include="language\resource_it.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_it.xaml" />
+    <Page Include="language\resource_ja.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_ja.xaml" />
+    <Page Include="language\resource_ko.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_ko.xaml" />
+    <Page Include="language\resource_nl.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_nl.xaml" />
+    <Page Include="language\resource_pl.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_pl.xaml" />
+    <Page Include="language\resource_pt.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_pt.xaml" />
+    <Page Include="language\resource_ru.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_ru.xaml" />
+    <Page Include="language\resource_tr.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_tr.xaml" />
+    <Page Include="language\resource_zh-cn.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_zh-cn.xaml" />
+    <Page Include="language\resource_zh-tw.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="language/resource_zh-tw.xaml" />
+    <Resource Remove="demo\img_fancontrol.png" />
+    <Resource Remove="demo\img_feature-manger.png" />
+    <Resource Remove="demo\img_ocoption.png" />
+    <Resource Remove="demo\img_pop-up_crosshair.png" />
+    <Resource Remove="demo\img_pup-up_switch.png" />
+    <Resource Remove="demo\location_fancontrol.png" />
+    <Resource Remove="feature-manager.ico" />
+    <Resource Remove="images\bg_b.png" />
+    <Resource Remove="images\bg_fan.png" />
+    <Resource Remove="images\bg_l.png" />
+    <Resource Remove="images\bg_m.png" />
+    <Resource Remove="images\bg_s.png" />
+    <Resource Remove="images\btn_app_nor.png" />
+    <Resource Remove="images\btn_app_over.png" />
+    <Resource Remove="images\btn_app_pre.png" />
+    <Resource Remove="images\btn_battery_dis.png" />
+    <Resource Remove="images\btn_battery_nor.png" />
+    <Resource Remove="images\btn_battery_over.png" />
+    <Resource Remove="images\btn_battery_pre.png" />
+    <Resource Remove="images\btn_close_nor.png" />
+    <Resource Remove="images\btn_close_over.png" />
+    <Resource Remove="images\btn_close_pre.png" />
+    <Resource Remove="images\btn_cpu_nor.png" />
+    <Resource Remove="images\btn_fan_dis.png" />
+    <Resource Remove="images\btn_fan_nor.png" />
+    <Resource Remove="images\btn_fan_over.png" />
+    <Resource Remove="images\btn_fan_pre.png" />
+    <Resource Remove="images\btn_focus.png" />
+    <Resource Remove="images\btn_forcus.png" />
+    <Resource Remove="images\btn_info_nor.png" />
+    <Resource Remove="images\btn_info_over.png" />
+    <Resource Remove="images\btn_info_pre.png" />
+    <Resource Remove="images\btn_klm_nor.png" />
+    <Resource Remove="images\btn_klm_nor_2.png" />
+    <Resource Remove="images\btn_klm_over.png" />
+    <Resource Remove="images\btn_klm_pre.png" />
+    <Resource Remove="images\btn_narrow_nor.png" />
+    <Resource Remove="images\btn_narrow_over.png" />
+    <Resource Remove="images\btn_narrow_pre.png" />
+    <Resource Remove="images\btn_nor.png" />
+    <Resource Remove="images\btn_normal.png" />
+    <Resource Remove="images\btn_over.png" />
+    <Resource Remove="images\btn_over1.png" />
+    <Resource Remove="images\btn_pre.png" />
+    <Resource Remove="images\btn_press.png" />
+    <Resource Remove="images\combobox_bg_nor.png" />
+    <Resource Remove="images\combobox_bg_over.png" />
+    <Resource Remove="images\combobox_bg_s_nor.png" />
+    <Resource Remove="images\combobox_bg_s_over.png" />
+    <Resource Remove="images\combobox_list_bg.png" />
+    <Resource Remove="images\combobox_list_hover.png" />
+    <Resource Remove="images\combobox_list_hover_s.png" />
+    <Resource Remove="images\fan_img_location.png" />
+    <Resource Remove="images\ic_balanced.png" />
+    <Resource Remove="images\ic_battermaster.png" />
+    <Resource Remove="images\ic_battery.png" />
+    <Resource Remove="images\ic_fanset_nor.png" />
+    <Resource Remove="images\ic_fanset_over.png" />
+    <Resource Remove="images\ic_fanset_pre.png" />
+    <Resource Remove="images\ic_performance.png" />
+    <Resource Remove="images\ic_silent.png" />
+    <Resource Remove="images\img_location.png" />
+    <Resource Remove="images\pop_bg.png" />
+    <Resource Remove="images\pop_btn_nor.png" />
+    <Resource Remove="images\pop_btn_over.png" />
+    <Resource Remove="imagev1\bg.png" />
+    <Resource Remove="imagev1\bg_fancontrol.png" />
+    <Resource Remove="imagev1\bg_fancontrol_single.png" />
+    <Resource Remove="imagev1\bg_ocoption.png" />
+    <Resource Remove="imagev1\btn_arrow_left_nor.png" />
+    <Resource Remove="imagev1\btn_arrow_left_pre.png" />
+    <Resource Remove="imagev1\btn_arrow_right_nor.png" />
+    <Resource Remove="imagev1\btn_arrow_right_pre.png" />
+    <Resource Remove="imagev1\btn_bar_nor.png" />
+    <Resource Remove="imagev1\btn_bar_pre.png" />
+    <Resource Remove="imagev1\btn_close_nor.png" />
+    <Resource Remove="imagev1\btn_close_over.png" />
+    <Resource Remove="imagev1\btn_close_pre.png" />
+    <Resource Remove="imagev1\btn_crosshair_nor.png" />
+    <Resource Remove="imagev1\btn_crosshair_pre.png" />
+    <Resource Remove="imagev1\btn_forcus.png" />
+    <Resource Remove="imagev1\btn_freeup_nor.png" />
+    <Resource Remove="imagev1\btn_freeup_pre.png" />
+    <Resource Remove="imagev1\btn_narrow_nor.png" />
+    <Resource Remove="imagev1\btn_narrow_over.png" />
+    <Resource Remove="imagev1\btn_narrow_pre.png" />
+    <Resource Remove="imagev1\btn_normal.png" />
+    <Resource Remove="imagev1\btn_over_1.png" />
+    <Resource Remove="imagev1\btn_popup_nor.png" />
+    <Resource Remove="imagev1\btn_popup_over.png" />
+    <Resource Remove="imagev1\btn_popup_pre.png" />
+    <Resource Remove="imagev1\btn_press.png" />
+    <Resource Remove="imagev1\btn_radio_off.png" />
+    <Resource Remove="imagev1\btn_radio_on.png" />
+    <Resource Remove="imagev1\btn_setting_nor.png" />
+    <Resource Remove="imagev1\btn_setting_over.png" />
+    <Resource Remove="imagev1\btn_setting_pre.png" />
+    <Resource Remove="imagev1\combobox_bg_nor.png" />
+    <Resource Remove="imagev1\combobox_bg_over.png" />
+    <Resource Remove="imagev1\combobox_list_hover.png" />
+    <Resource Remove="imagev1\ic_battery.png" />
+    <Resource Remove="imagev1\ic_battery_1.png" />
+    <Resource Remove="imagev1\ic_battery_s.png" />
+    <Resource Remove="imagev1\ic_crosshair.png" />
+    <Resource Remove="imagev1\ic_crosshair_1.png" />
+    <Resource Remove="imagev1\ic_dashboard.png" />
+    <Resource Remove="imagev1\ic_fn.png" />
+    <Resource Remove="imagev1\ic_gpu.png" />
+    <Resource Remove="imagev1\ic_klm.png" />
+    <Resource Remove="imagev1\ic_next.png" />
+    <Resource Remove="imagev1\ic_performance.png" />
+    <Resource Remove="imagev1\ic_silent.png" />
+    <Resource Remove="imagev1\ic_switch.png" />
+    <Resource Remove="imagev1\ic_switch_windows.png" />
+    <Resource Remove="imagev1\ic_windows.png" />
+    <Resource Remove="imagev1\ic_windows_switch.png" />
+    <Resource Remove="imagev1\popup.png" />
+    <Resource Remove="imagev1\pop_warning.png" />
+    <Resource Remove="imagev1\switch_off.png" />
+    <Resource Remove="imagev1\switch_on.png" />
+    <Resource Include="demo\img_fancontrol.png" LogicalName="demo/img_fancontrol.png" />
+    <Resource Include="demo\img_feature-manger.png" LogicalName="demo/img_feature manger.png" />
+    <Resource Include="demo\img_ocoption.png" LogicalName="demo/img_ocoption.png" />
+    <Resource Include="demo\img_pop-up_crosshair.png" LogicalName="demo/img_pop up_crosshair.png" />
+    <Resource Include="demo\img_pup-up_switch.png" LogicalName="demo/img_pup up_switch.png" />
+    <Resource Include="demo\location_fancontrol.png" LogicalName="demo/location_fancontrol.png" />
+    <Resource Include="feature-manager.ico" LogicalName="feature manager.ico" />
+    <Resource Include="images\bg_b.png" LogicalName="images/bg_b.png" />
+    <Resource Include="images\bg_fan.png" LogicalName="images/bg_fan.png" />
+    <Resource Include="images\bg_l.png" LogicalName="images/bg_l.png" />
+    <Resource Include="images\bg_m.png" LogicalName="images/bg_m.png" />
+    <Resource Include="images\bg_s.png" LogicalName="images/bg_s.png" />
+    <Resource Include="images\btn_app_nor.png" LogicalName="images/btn_app_nor.png" />
+    <Resource Include="images\btn_app_over.png" LogicalName="images/btn_app_over.png" />
+    <Resource Include="images\btn_app_pre.png" LogicalName="images/btn_app_pre.png" />
+    <Resource Include="images\btn_battery_dis.png" LogicalName="images/btn_battery_dis.png" />
+    <Resource Include="images\btn_battery_nor.png" LogicalName="images/btn_battery_nor.png" />
+    <Resource Include="images\btn_battery_over.png" LogicalName="images/btn_battery_over.png" />
+    <Resource Include="images\btn_battery_pre.png" LogicalName="images/btn_battery_pre.png" />
+    <Resource Include="images\btn_close_nor.png" LogicalName="images/btn_close_nor.png" />
+    <Resource Include="images\btn_close_over.png" LogicalName="images/btn_close_over.png" />
+    <Resource Include="images\btn_close_pre.png" LogicalName="images/btn_close_pre.png" />
+    <Resource Include="images\btn_cpu_nor.png" LogicalName="images/btn_cpu_nor .png" />
+    <Resource Include="images\btn_fan_dis.png" LogicalName="images/btn_fan_dis.png" />
+    <Resource Include="images\btn_fan_nor.png" LogicalName="images/btn_fan_nor.png" />
+    <Resource Include="images\btn_fan_over.png" LogicalName="images/btn_fan_over.png" />
+    <Resource Include="images\btn_fan_pre.png" LogicalName="images/btn_fan_pre.png" />
+    <Resource Include="images\btn_focus.png" LogicalName="images/btn_focus.png" />
+    <Resource Include="images\btn_forcus.png" LogicalName="images/btn_forcus.png" />
+    <Resource Include="images\btn_info_nor.png" LogicalName="images/btn_info_nor.png" />
+    <Resource Include="images\btn_info_over.png" LogicalName="images/btn_info_over.png" />
+    <Resource Include="images\btn_info_pre.png" LogicalName="images/btn_info_pre.png" />
+    <Resource Include="images\btn_klm_nor.png" LogicalName="images/btn_klm_nor .png" />
+    <Resource Include="images\btn_klm_nor_2.png" LogicalName="images/btn_klm_nor.png" />
+    <Resource Include="images\btn_klm_over.png" LogicalName="images/btn_klm_over.png" />
+    <Resource Include="images\btn_klm_pre.png" LogicalName="images/btn_klm_pre.png" />
+    <Resource Include="images\btn_narrow_nor.png" LogicalName="images/btn_narrow_nor.png" />
+    <Resource Include="images\btn_narrow_over.png" LogicalName="images/btn_narrow_over.png" />
+    <Resource Include="images\btn_narrow_pre.png" LogicalName="images/btn_narrow_pre.png" />
+    <Resource Include="images\btn_nor.png" LogicalName="images/btn_nor.png" />
+    <Resource Include="images\btn_normal.png" LogicalName="images/btn_normal.png" />
+    <Resource Include="images\btn_over.png" LogicalName="images/btn_over.png" />
+    <Resource Include="images\btn_over1.png" LogicalName="images/btn_over1.png" />
+    <Resource Include="images\btn_pre.png" LogicalName="images/btn_pre.png" />
+    <Resource Include="images\btn_press.png" LogicalName="images/btn_press.png" />
+    <Resource Include="images\combobox_bg_nor.png" LogicalName="images/combobox_bg_nor.png" />
+    <Resource Include="images\combobox_bg_over.png" LogicalName="images/combobox_bg_over.png" />
+    <Resource Include="images\combobox_bg_s_nor.png" LogicalName="images/combobox_bg_s_nor.png" />
+    <Resource Include="images\combobox_bg_s_over.png" LogicalName="images/combobox_bg_s_over.png" />
+    <Resource Include="images\combobox_list_bg.png" LogicalName="images/combobox_list_bg.png" />
+    <Resource Include="images\combobox_list_hover.png" LogicalName="images/combobox_list_hover.png" />
+    <Resource Include="images\combobox_list_hover_s.png" LogicalName="images/combobox_list_hover_s.png" />
+    <Resource Include="images\fan_img_location.png" LogicalName="images/fan_img_location.png" />
+    <Resource Include="images\ic_balanced.png" LogicalName="images/ic_balanced.png" />
+    <Resource Include="images\ic_battermaster.png" LogicalName="images/ic_battermaster.png" />
+    <Resource Include="images\ic_battery.png" LogicalName="images/ic_battery.png" />
+    <Resource Include="images\ic_fanset_nor.png" LogicalName="images/ic_fanset_nor.png" />
+    <Resource Include="images\ic_fanset_over.png" LogicalName="images/ic_fanset_over.png" />
+    <Resource Include="images\ic_fanset_pre.png" LogicalName="images/ic_fanset_pre.png" />
+    <Resource Include="images\ic_performance.png" LogicalName="images/ic_performance.png" />
+    <Resource Include="images\ic_silent.png" LogicalName="images/ic_silent.png" />
+    <Resource Include="images\img_location.png" LogicalName="images/img_location.png" />
+    <Resource Include="images\pop_bg.png" LogicalName="images/pop_bg.png" />
+    <Resource Include="images\pop_btn_nor.png" LogicalName="images/pop_btn_nor.png" />
+    <Resource Include="images\pop_btn_over.png" LogicalName="images/pop_btn_over.png" />
+    <Resource Include="imagev1\bg.png" LogicalName="imagev1/bg.png" />
+    <Resource Include="imagev1\bg_fancontrol.png" LogicalName="imagev1/bg_fancontrol.png" />
+    <Resource Include="imagev1\bg_fancontrol_single.png" LogicalName="imagev1/bg_fancontrol_single.png" />
+    <Resource Include="imagev1\bg_ocoption.png" LogicalName="imagev1/bg_ocoption.png" />
+    <Resource Include="imagev1\btn_arrow_left_nor.png" LogicalName="imagev1/btn_arrow_left_nor.png" />
+    <Resource Include="imagev1\btn_arrow_left_pre.png" LogicalName="imagev1/btn_arrow_left_pre.png" />
+    <Resource Include="imagev1\btn_arrow_right_nor.png" LogicalName="imagev1/btn_arrow_right_nor.png" />
+    <Resource Include="imagev1\btn_arrow_right_pre.png" LogicalName="imagev1/btn_arrow_right_pre.png" />
+    <Resource Include="imagev1\btn_bar_nor.png" LogicalName="imagev1/btn_bar_nor.png" />
+    <Resource Include="imagev1\btn_bar_pre.png" LogicalName="imagev1/btn_bar_pre.png" />
+    <Resource Include="imagev1\btn_close_nor.png" LogicalName="imagev1/btn_close_nor.png" />
+    <Resource Include="imagev1\btn_close_over.png" LogicalName="imagev1/btn_close_over.png" />
+    <Resource Include="imagev1\btn_close_pre.png" LogicalName="imagev1/btn_close_pre.png" />
+    <Resource Include="imagev1\btn_crosshair_nor.png" LogicalName="imagev1/btn_crosshair_nor.png" />
+    <Resource Include="imagev1\btn_crosshair_pre.png" LogicalName="imagev1/btn_crosshair_pre.png" />
+    <Resource Include="imagev1\btn_forcus.png" LogicalName="imagev1/btn_forcus .png" />
+    <Resource Include="imagev1\btn_freeup_nor.png" LogicalName="imagev1/btn_freeup_nor.png" />
+    <Resource Include="imagev1\btn_freeup_pre.png" LogicalName="imagev1/btn_freeup_pre.png" />
+    <Resource Include="imagev1\btn_narrow_nor.png" LogicalName="imagev1/btn_narrow_nor.png" />
+    <Resource Include="imagev1\btn_narrow_over.png" LogicalName="imagev1/btn_narrow_over.png" />
+    <Resource Include="imagev1\btn_narrow_pre.png" LogicalName="imagev1/btn_narrow_pre.png" />
+    <Resource Include="imagev1\btn_normal.png" LogicalName="imagev1/btn_normal.png" />
+    <Resource Include="imagev1\btn_over_1.png" LogicalName="imagev1/btn_over_1.png" />
+    <Resource Include="imagev1\btn_popup_nor.png" LogicalName="imagev1/btn_popup_nor.png" />
+    <Resource Include="imagev1\btn_popup_over.png" LogicalName="imagev1/btn_popup_over.png" />
+    <Resource Include="imagev1\btn_popup_pre.png" LogicalName="imagev1/btn_popup_pre.png" />
+    <Resource Include="imagev1\btn_press.png" LogicalName="imagev1/btn_press.png" />
+    <Resource Include="imagev1\btn_radio_off.png" LogicalName="imagev1/btn_radio_off.png" />
+    <Resource Include="imagev1\btn_radio_on.png" LogicalName="imagev1/btn_radio_on.png" />
+    <Resource Include="imagev1\btn_setting_nor.png" LogicalName="imagev1/btn_setting_nor.png" />
+    <Resource Include="imagev1\btn_setting_over.png" LogicalName="imagev1/btn_setting_over.png" />
+    <Resource Include="imagev1\btn_setting_pre.png" LogicalName="imagev1/btn_setting_pre.png" />
+    <Resource Include="imagev1\combobox_bg_nor.png" LogicalName="imagev1/combobox_bg_nor.png" />
+    <Resource Include="imagev1\combobox_bg_over.png" LogicalName="imagev1/combobox_bg_over.png" />
+    <Resource Include="imagev1\combobox_list_hover.png" LogicalName="imagev1/combobox_list_hover.png" />
+    <Resource Include="imagev1\ic_battery.png" LogicalName="imagev1/ic_battery.png" />
+    <Resource Include="imagev1\ic_battery_1.png" LogicalName="imagev1/ic_battery_1.png" />
+    <Resource Include="imagev1\ic_battery_s.png" LogicalName="imagev1/ic_battery_s.png" />
+    <Resource Include="imagev1\ic_crosshair.png" LogicalName="imagev1/ic_crosshair.png" />
+    <Resource Include="imagev1\ic_crosshair_1.png" LogicalName="imagev1/ic_crosshair_1.png" />
+    <Resource Include="imagev1\ic_dashboard.png" LogicalName="imagev1/ic_dashboard.png" />
+    <Resource Include="imagev1\ic_fn.png" LogicalName="imagev1/ic_fn.png" />
+    <Resource Include="imagev1\ic_gpu.png" LogicalName="imagev1/ic_gpu.png" />
+    <Resource Include="imagev1\ic_klm.png" LogicalName="imagev1/ic_klm.png" />
+    <Resource Include="imagev1\ic_next.png" LogicalName="imagev1/ic_next.png" />
+    <Resource Include="imagev1\ic_performance.png" LogicalName="imagev1/ic_performance.png" />
+    <Resource Include="imagev1\ic_silent.png" LogicalName="imagev1/ic_silent.png" />
+    <Resource Include="imagev1\ic_switch.png" LogicalName="imagev1/ic_switch.png" />
+    <Resource Include="imagev1\ic_switch_windows.png" LogicalName="imagev1/ic_switch_windows.png" />
+    <Resource Include="imagev1\ic_windows.png" LogicalName="imagev1/ic_windows.png" />
+    <Resource Include="imagev1\ic_windows_switch.png" LogicalName="imagev1/ic_windows_switch.png" />
+    <Resource Include="imagev1\popup.png" LogicalName="imagev1/popup.png" />
+    <Resource Include="imagev1\pop_warning.png" LogicalName="imagev1/pop_warning.png" />
+    <Resource Include="imagev1\switch_off.png" LogicalName="imagev1/switch_off.png" />
+    <Resource Include="imagev1\switch_on.png" LogicalName="imagev1/switch_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="PresentationFramework.Aero">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8.1\PresentationFramework.Aero.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="PresentationFramework.Aero2">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8.1\PresentationFramework.Aero2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Expression.Drawing">
+      <HintPath>..\feature manager\Microsoft.Expression.Drawing.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="MSIWMIACPI2">
+      <HintPath>..\feature manager\MSIWMIACPI2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="NamedPipeClientLib">
+      <HintPath>..\feature manager\NamedPipeClientLib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="MSI_NB_LedControl">
+      <HintPath>..\feature manager\MSI_NB_LedControl.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MSI_NB_4Zone">
+      <HintPath>..\feature manager\MSI_NB_4Zone.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Resources.Extensions" Version="8.0.0" />
+  </ItemGroup>
+</Project>
+
+
+

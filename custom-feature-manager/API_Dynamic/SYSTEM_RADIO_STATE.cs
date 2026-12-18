@@ -1,0 +1,7 @@
+namespace API_Dynamic;
+
+public enum SYSTEM_RADIO_STATE
+{
+	SRS_RADIO_ENABLED,
+	SRS_RADIO_DISABLED
+}

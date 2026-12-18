@@ -1,0 +1,10 @@
+bin/
+obj/
+re/
+.vs/
+*.user
+
+# Local vendor reference bundle and generated build/release outputs
+feature manager/
+custom-feature-manager/artifacts/
+custom-feature-manager/dist/
